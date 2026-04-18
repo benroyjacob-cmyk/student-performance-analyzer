@@ -1,2 +1,30 @@
-# student-performance-analyzer
-Student Performance Analyzer using Python, NumPy and CSV with ranking and grading system
+# Student Performance Analyzer
+
+This is a Python-based application that analyzes student performance using multiple subjects.
+
+## Features
+- Input student data
+- Multi-subject marks (Maths, Physics, Chemistry)
+- Calculates total and average
+- Assigns grades automatically
+- Ranking system
+- Stores data using CSV
+- Displays output in professional table format
+
+## Technologies Used
+- Python
+- NumPy
+- Tabulate
+
+## How to Run
+1. Install libraries:
+   pip install numpy tabulate
+
+2. Run the program:
+   python main.py
+
+## Purpose
+This project helps automate student performance analysis, reduce manual work, and provide clear insights.
+
+## Author
+Benroy Jacob Philip
